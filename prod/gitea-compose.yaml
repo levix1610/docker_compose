@@ -2,7 +2,7 @@
 
 services:
   gitea:
-    image: gitea/gitea:28.4.0  # updated (11/16/26)
+    image: gitea/gitea:28.5.0  # updated (12/19/26)
     container_name: gitea
     restart: unless-stopped
     environment:
